@@ -2,6 +2,27 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>0.9.6</title>
+            <pubDate>Thu, 26 Nov 2026 19:02:26 +0100</pubDate>
+            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
+            <sparkle:version>930</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kadaver 0.9.6</h3>
+<ul>
+<li>Fünf neue Detailstufen mit Illustration und eigenem 3D-Schema: Dickdarmkrypte, Milzpulpa, Thymusläppchen, dermale Papille und Ohrspeicheldrüse</li>
+<li>Explosionsansicht hält die fokussierte Struktur in der Bildmitte</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.6/Kadaver-0.9.6.zip" length="393222671" type="application/octet-stream" sparkle:edSignature="UtiSbtTgqyvkKO8T22/wR1JdWoqyd+iBFdzTqY4XRa0xbcRH7qoCQFiYp3mUbPfJv3ilalGn4HIni/e35WtFCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.6/Kadaver930-923.delta" sparkle:deltaFrom="923" length="29692358" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jD3y3uXphhVtKWZ7VPok8nhrPUNWOqnPY08J+8RFaYjYQvEQXwSFtcnQ7HPG3oHIv56l25T/b2pCH2H2xEQ2Bw=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.6/Kadaver930-884.delta" sparkle:deltaFrom="884" length="30328322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="bBmxtXmpjYuAc63C7V/EFA2bzNGwykfMKepfmFDYnH+sxmOC22BZy5igz1qoFB1N6qdX1l/AbjrBtZ2BCpt9DA=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.6/Kadaver930-877.delta" sparkle:deltaFrom="877" length="30413474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="w2lDBe2UgF3c52rq8RWg7TVj4Ob3XNvTlIhd2AuMCNmT0/T9vftIvdYB3nnBolnjuBpZmCBbD2t4oQ5CBLV6Cw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.5</title>
             <pubDate>Fri, 20 Nov 2026 14:36:07 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
@@ -134,39 +155,6 @@
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver755-753.delta" sparkle:deltaFrom="753" length="498514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8SqjCwHZETiCC6ba+mSScZQ+6f4CwUcXlKBhCnVz+8ZftyVZcEPwl4y0k4mQrQWb06r4NUZGrVFHUqzUGT9NCw=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver755-752.delta" sparkle:deltaFrom="752" length="503430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wpnufx0tBXqXKsQcxGzSLCL8kAu+RNUsVMRsoircxANDI6T01zlptTe+fs7/m539YOjTQzRX3Hb6ofG6EDkdBw=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver755-746.delta" sparkle:deltaFrom="746" length="919034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/lr7ZUe51+e9yhaZQkNb9otjQloQF6K4ADlqw4Xg1RdNmG7DwuDgO/0Yg0lJ7kMJ5BI7epGE/IxLh/L6ztaAAg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.8.3</title>
-            <pubDate>Fri, 06 Nov 2026 14:54:17 +0100</pubDate>
-            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
-            <sparkle:version>700</sparkle:version>
-            <sparkle:shortVersionString>0.8.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kadaver 0.8.3</h3>
-<ul>
-<li>Animationen und Lerntouren: Herzzyklus, Atmung, Pro- und Supination und Blutkreislauf laufen mit Untertiteln und Quellen; 18 Touren führen mit Kamerafahrten durch das Modell.</li>
-<li>Knochenpunkte, Ursprung und Ansatz: Belegte Knochenpunkte sowie Ursprungs- und Ansatzflächen der Muskeln lassen sich anzeigen und in Benennen, Finden und Beschriften abfragen.</li>
-<li>Funktionsquiz: Übe die Innervation ausgewählter Muskeln mit Texteingabe oder Auswahl am Modell.</li>
-<li>Mikroanatomische Detailstufen: Nephron, Lungenbläschen, Leberläppchen, Insel und Zotten lassen sich als HRA-Illustrationen öffnen und direkt üben.</li>
-<li>Leitungsbahnen abspielen: Leitungsbahnen laufen vom Ursprung in die Äste und lassen sich Station für Station abspielen.</li>
-<li>Muskellogen und Beschreibungen: Die Muskellogen der Extremitäten sind eigene Gruppen; für die obere Extremität gibt es quellenbasierte Beschreibungen und klinische Hinweise.</li>
-<li>Gelenkbewegungen: Bilateral geprüfte Gelenkbewegungen lassen sich über die Inspektorleiste steuern.</li>
-<li>Schichten, Explosion und Schnitte: Der Tiefenregler wirkt in allen Übungen, die Explosionsansicht zieht Strukturgruppen auseinander, und die Schnittlinie lässt sich auf die Wirbelsegmente C1 bis L5 setzen.</li>
-<li>Ansichten, Pins und Notizen: Gespeicherte Ansichten nehmen Zeichnungen und verankerte Pins auf; eigene Strukturnotizen werden automatisch und nur lokal gespeichert.</li>
-<li>Austausch mit Anki: Anki-Stapel lassen sich importieren und Strukturen zuordnen; Lernlisten und Ansichten werden als Anki- oder CSV-Bildkarten exportiert.</li>
-<li>Assistent und Referenzbilder: Der Anatomie-Assistent ist optional; eigene Bildpakete importierst du lokal über die Einstellungen.</li>
-<li>Stabil oder Beta: In den Einstellungen wählst du den Updatekanal; Betas sind im Updatefenster als solche gekennzeichnet.</li>
-<li>Sicherere lokale Daten: Ersetzte oder veraltete Lernstandsdateien werden vor dem Schreiben erkannt; Speicherfehler werden sichtbar gemeldet.</li>
-<li>Bedienung: ⌘1 bis ⌘7 wechseln die Ansichten, Suchen lassen sich mit Escape leeren, und VoiceOver liest Regler und Kameraknöpfe verständlich vor.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.3/Kadaver-0.8.3.zip" length="261219664" type="application/octet-stream" sparkle:edSignature="UlFstWIrpupo1ExuiHBdMOrSL62xdM0BqMvmLnR7XTZfkqS14V05DHt1l31tgcZByPNKQya4EdWgIsQAI7yBDA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.3/Kadaver700-673.delta" sparkle:deltaFrom="673" length="1685094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LNEPIC/MAtldZfEFiGx2/uwSG8R8HubgOZJ8GaNc4vKnDfue8QTvMnRzI5NiPkM7bZrmw3wOI7Y2W6PItZk6Bg=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.3/Kadaver700-671.delta" sparkle:deltaFrom="671" length="1685386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZsnAJoGKPE8QjG2bVNMBY2o9bLRgsqKRX/XVP6d4XE+IG90JWjhur6r3h5JyhoRqH7t2/5gwLuchEGgfVhAQBA=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.3/Kadaver700-668.delta" sparkle:deltaFrom="668" length="1684978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hp0q+rTG3mBHc4O7249NnAn9S3R1LUqLJCebxntlgbyEMJwU9AU5Txd3Kbkmm9L+ciX3JCYZlAIElPxJVI0iCA=="/>
             </sparkle:deltas>
         </item>
     </channel>
