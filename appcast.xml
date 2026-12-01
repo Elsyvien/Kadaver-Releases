@@ -2,6 +2,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>0.9.7</title>
+            <pubDate>Tue, 01 Dec 2026 18:40:20 +0100</pubDate>
+            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
+            <sparkle:version>955</sparkle:version>
+            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kadaver 0.9.7</h3>
+<ul>
+<li>Präparieraufgaben im 3D-Modell: N. medianus in der Ellenbeuge, N. ischiadicus in der Regio glutealis, A. femoralis im Trigonum femorale und N. tibialis in der Fossa poplitea, jeweils rechts und links</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver-0.9.7.zip" length="393381685" type="application/octet-stream" sparkle:edSignature="Kp4ONGrLh/SODxkIqtWHp2dsmyT5N3lJ2SNSg4ztI5qbFCVqsDclwGiJvS544c/UxFtKg2RUADnsG/sA84CvBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver955-930.delta" sparkle:deltaFrom="930" length="1281914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FlEuHYugQwqUStVs0bYdJauPtB325IP2ahJi6S29s1t4rwRWPda4UOUR+qhP5ZnP2ILvk9XnQH2KJxqBpP9bAw=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver955-923.delta" sparkle:deltaFrom="923" length="30401622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ePx05SreQ1C5Wwe5bSXrMa6YteJSiSDZ85+95/D1xhVm8DK/JeM+OO3rGteD26dnL5AASvgAKuyHolU2ogiKDg=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver955-884.delta" sparkle:deltaFrom="884" length="30724654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="03nDOQvIoYGi7AZjFGtufjAsn+8f7xCinNjonFW2BgUwbyPByuN9MSM/KIBLWTL6MmD+VEBjigLB5pNeL+MeBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.6</title>
             <pubDate>Thu, 26 Nov 2026 19:02:26 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
@@ -133,29 +153,5 @@
             </sparkle:deltas>
         </item>
         <title>Kadaver</title>
-        <item>
-            <title>0.8.9</title>
-            <pubDate>Wed, 11 Nov 2026 10:50:33 +0100</pubDate>
-            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
-            <sparkle:version>755</sparkle:version>
-            <sparkle:shortVersionString>0.8.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kadaver 0.8.9</h3>
-<ul>
-<li>Bewegte Anatomie: Herzschlag, Atmung und Gelenkbewegungen</li>
-<li>Lymphabfluss und Erregungsleitung am N. medianus; Animationsbibliothek mit 18 Animationen</li>
-<li>Erweiterter weiblicher Atlas und neue Lernsets für Kopf, Hand und Kiefer</li>
-<li>Korrigierte anatomische Namen und Lernnotizen; geprüfte Ursprung- und Ansatzmarker</li>
-<li>Flüssigere Kamerabewegung bei ausgewählten Muskeln und weitere Verbesserungen</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver-0.8.9.zip" length="285379278" type="application/octet-stream" sparkle:edSignature="8O79ObGvIdu2w+xLFOCHYSVWYGG+SpkutpMT3qmZN8Zy5GPkpsaHozHj6XZY3oRR/w+/n9WH57xlKgLMXT2bBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver755-753.delta" sparkle:deltaFrom="753" length="498514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8SqjCwHZETiCC6ba+mSScZQ+6f4CwUcXlKBhCnVz+8ZftyVZcEPwl4y0k4mQrQWb06r4NUZGrVFHUqzUGT9NCw=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver755-752.delta" sparkle:deltaFrom="752" length="503430" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Wpnufx0tBXqXKsQcxGzSLCL8kAu+RNUsVMRsoircxANDI6T01zlptTe+fs7/m539YOjTQzRX3Hb6ofG6EDkdBw=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.8.9/Kadaver755-746.delta" sparkle:deltaFrom="746" length="919034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/lr7ZUe51+e9yhaZQkNb9otjQloQF6K4ADlqw4Xg1RdNmG7DwuDgO/0Yg0lJ7kMJ5BI7epGE/IxLh/L6ztaAAg=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
