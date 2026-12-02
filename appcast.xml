@@ -2,6 +2,30 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.0.0</title>
+            <pubDate>Wed, 02 Dec 2026 23:49:40 +0100</pubDate>
+            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
+            <sparkle:version>975</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kadaver 1.0.0</h3>
+<ul>
+<li>Kadaver 1.0.0 „Integrum“</li>
+<li>Leitungsbahnen (Verlauf, Routen, Nachverfolgen) und Strukturhierarchie für den regulären Betrieb freigegeben</li>
+<li>14 Muskellogen der Extremitäten mit Faszien, geprüfter Innervation, Lernsets und Übung „Welche Loge?“</li>
+<li>Schichtabtragung am Oberarm und 30 zweisprachige klinische Lernfälle an den zugeordneten Strukturen</li>
+<li>Überarbeitete einheitliche Review-Darstellung auf Mac und iPad sowie iPad-App auf Version 1.0.0 angeglichen</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.0/Kadaver-1.0.0.zip" length="393306202" type="application/octet-stream" sparkle:edSignature="RhLAD8dAW5xdJv7UlF4gmyJXSN01lgUO2XLeOtVZNdBHjUZrdxYeB1wmcMugz01tSuB6KAmvflUDobnxdBxaBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.0/Kadaver975-962.delta" sparkle:deltaFrom="962" length="606738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qTXGfJLx501PbM1XzrXd6X1FgfYVI09ZzedKr6HAhZLAm7WRM53bFfzNXaINR8sPsryqqZuw0odZHsoUiyf0Dg=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.0/Kadaver975-955.delta" sparkle:deltaFrom="955" length="1432350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N5IXcO4/43dR1uNkYJSNkEYZVRqMPLTOKnieNNOzUUuigZXWww8jS1c8x1a6EMC/+NaLM6sLC6q4pRyIvgXzAg=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.0/Kadaver975-930.delta" sparkle:deltaFrom="930" length="1778886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SN4bcheGC4jde0mpfVCVu4qHGlkNQCe7TgU5fX5G0mgw1etV4GKq2gJ1hBjwEM+6CcJzcw29pYfBMaJpole/AQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.8</title>
             <pubDate>Wed, 02 Dec 2026 01:36:02 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
@@ -117,34 +141,6 @@
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.4/Kadaver884-877.delta" sparkle:deltaFrom="877" length="792054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ALtsILZFtFERYjroqc9/0Jas3a2dQaEf78uAK2Yp8ulnraRaBusdDwIpFfU5CT7GQ8dne4emBBCjuvVV6cWECA=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.4/Kadaver884-876.delta" sparkle:deltaFrom="876" length="790966" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gkC5nrxdaTvpW6zbWPvCL5guOCsA26ronuz8+REU1NGkijBhsUxJNf+PUkqoXoWuw8N81aD/y5kNLQt8ReF0BA=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.4/Kadaver884-873.delta" sparkle:deltaFrom="873" length="831074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lxd9p6ElCGiLYN48OliQ81NQhKl/hL3y7WGt6OZPpew5bGnA1h+yGzTJYfu19gUH/XkuwXs8IE1ej5W70DnRCw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.9.3</title>
-            <pubDate>Wed, 18 Nov 2026 02:26:44 +0100</pubDate>
-            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
-            <sparkle:version>877</sparkle:version>
-            <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kadaver 0.9.3</h3>
-<ul>
-<li>- Systemübersicht: Die neue Seite Systeme (⌘8) zeigt jedes Körpersystem des Atlas als Karte mit Bild und Lernstand. Ein Klick öffnet das System über den ganzen Körper, das Kontextmenü startet Benennen, Finden oder Beschriften.</li>
-<li>- Saubere Seitenspalte: Listen in der rechten Spalte laufen beim Scrollen nicht mehr hinter die Symbole der Symbolleiste.</li>
-<li>- Detailstufen in 3D: Nephron, Lungenbläschen, Leberläppchen, Langerhans-Insel und Darmzotte sind als 3D-Modelle mit Lumina und Schnittflächen verfügbar. Benennen, Finden und Beschriften funktionieren direkt am Modell.</li>
-<li>- Studiolicht: Eine Beleuchtung, die der Kamera folgt, und weiche Schatten lassen Strukturen plastischer erscheinen. Markierungen behalten ihren Kontrast.</li>
-<li>- Erweiterter weiblicher Atlas: Rippen, Unterkiefer und Schädel ergänzen den weiblichen Atlas. Quizfilter, Seitenzuordnungen und Quellenangaben sind korrigiert.</li>
-<li>- Organe auf Deutsch finden: Die Suche findet Organe auch unter deutschen Namen wie Lunge, Niere oder Gallenblase. Acht zusätzliche Lernsets behandeln Plexus, anatomische Räume und Gefäßsysteme.</li>
-<li>- Überarbeitete Animationen: Acht zusätzliche Sequenzen sowie klarere Bewegungs- und Strömungspfeile ergänzen die Animationen. Blutfluss und Herzfüllung sind überarbeitet.</li>
-<li>- Englische Inhalte: Strukturbeschreibungen und Datenschutzerklärung sind jetzt auch auf Englisch verfügbar.</li>
-<li>- Zuverlässiger üben und importieren: Ausgeblendete Teile kehren in den Übungen der Detailstufen zurück, und Bildexporte erfassen keine verdeckte Ansicht mehr. Anki-Import, Referenzpakete und gespeicherte Listen behandeln fehlerhafte Daten robuster.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.3/Kadaver-0.9.3.zip" length="354693103" type="application/octet-stream" sparkle:edSignature="V7MtBhj2sBMSi9ZA6gXQDGkpw+oOh57HcEKy52A1JHwn4WB/D11Sbi4VQ2ijs5yLdja8elLa8OYjt+2RaX1MBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.3/Kadaver877-876.delta" sparkle:deltaFrom="876" length="4222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="N9TZIWiO2Wtj32BSWgqsz+Rn9uY5DwWa4i/3mDQXrRxpM3C2UzPLLK8R23IrUcki+At3KcG3RVd1u00erGfPBg=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.3/Kadaver877-873.delta" sparkle:deltaFrom="873" length="260786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dMBl3Pl3vE4T2oHFLVaVmECWaePv+nkcY5oKVjuRgGjx/1O3OaUP85zDV64jqKurauJlCasqz1qrgGxaI0NgDw=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.3/Kadaver877-868.delta" sparkle:deltaFrom="868" length="1381634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MyebJPUbUGTUbvqD0EPCCgGBwePOXiykqUtC3JJzWrP+t8AeOufds49LOAYCN6o3j7OBewrOZ2w2HcVDTcjxCQ=="/>
             </sparkle:deltas>
         </item>
         <title>Kadaver</title>
