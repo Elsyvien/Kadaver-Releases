@@ -2,6 +2,30 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Sat, 19 Dec 2026 16:13:46 +0100</pubDate>
+            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
+            <sparkle:version>1047</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kadaver 1.1.2</h3>
+<ul>
+<li>Gewebezoom: stufenlos vom Organ bis ins eingebettete Mikromodell (15 Organe und Gewebe, schematische Lage)</li>
+<li>Übersichtlichere Strukturdetails in der Seitenleiste, jetzt ohne doppelte Quellenlinks</li>
+<li>Schnittebenen auch in Lernsets und eigenen Listen</li>
+<li>Anonyme Nutzungsdaten über TelemetryDeck (abschaltbar unter Einstellungen › Allgemein › Datenschutz; Datenschutzerklärung Version 5)</li>
+<li>Fehlerbehebungen für die Datenschutzansicht auf dem iPad und die Prüfungs-Nutzungsdaten</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.2/Kadaver-1.1.2.zip" length="479283534" type="application/octet-stream" sparkle:edSignature="gSI+kfmd5cCx9/mz7X13pQtBjTGwckx04LlesoYSih0MwjH0oh9mUBOs/tB+qOopSzHJc3pRwfXcatQfj2pTDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.2/Kadaver1047-1045.delta" sparkle:deltaFrom="1045" length="501586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="s52+DHAs9v0q0TdccxgGMVTcMZblAD2ImjKByGEdmMkci19D56d1ChtIWdddBkqR1RxUxBAkWfIwnif8IzhTCw=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.2/Kadaver1047-1041.delta" sparkle:deltaFrom="1041" length="949038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lro/hjeJU0fD+b+sKPWoN3hCHm0is5pYM7NL0KwbxFBBvYiJq0WUzNzMUmoUpD4r5Qza5fZz/2qPDKHf0awlBA=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.2/Kadaver1047-1023.delta" sparkle:deltaFrom="1023" length="39087438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DeWYQO2eKa54mQ3fNioBSzzOgrZAWruLSr7VL8VFM0jYX/DVQK6IoOmp1rm6S0pZdP0cBZ/1gB3Uo5+hXMy7Cg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Thu, 17 Dec 2026 14:52:59 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
@@ -25,30 +49,6 @@
             </sparkle:deltas>
         </item>
         <item>
-            <title>1.1.0</title>
-            <pubDate>Thu, 17 Dec 2026 04:19:53 +0100</pubDate>
-            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>1041</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kadaver 1.1.0 (Beta)</h3>
-<p><strong>Beta-Version: eine Vorabversion zum Testen. Sie wird nur angeboten, wenn in den Einstellungen der Updatekanal Beta gewählt ist.</strong></p>
-<ul>
-<li>Gewebezoom: stufenlos vom Organ bis ins Gewebe, 15 Organe und Gewebe</li>
-<li>Übersichtlichere Strukturdetails in der Seitenleiste</li>
-<li>Schnittebenen in Lernsets und eigenen Listen</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.0/Kadaver-1.1.0.zip" length="479129607" type="application/octet-stream" sparkle:edSignature="UcgEAaoNMKdwh8n+BNn99El1k8ntKobgF2QGcEjFR/kDsys+H+JzNhVhW/mEei9zHfNydM8N8ApTIRMJtsMXAQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.0/Kadaver1041-1023.delta" sparkle:deltaFrom="1023" length="38896058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W7bndn2hpWfvPrzvZlxeAZLNV6UGzIGO0caTJ8y6xPTW3cDeVD1MP0bZcQLAy6YGjUJ/a+AtpOL+j5CbV99eDQ=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.0/Kadaver1041-1005.delta" sparkle:deltaFrom="1005" length="60068118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4oZ8G3qpoJ/dWBmTN6Sm2wn2b3ugaOPzsUlrrSApKrE0oXrCmF04dNhJ1l9rK4bAcfb22VqpwiE24RQW9dvaDw=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.1.0/Kadaver1041-996.delta" sparkle:deltaFrom="996" length="65556558" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iSyt2Gr4RTFyJnlS1XXwBe+LOu2DNMPdybQMSODhNGhxvJ+NHkCs6Si26gRTrYI8fWdOhEWZYgMpGuxwJ6NYCg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
             <title>1.0.3</title>
             <pubDate>Mon, 14 Dec 2026 10:01:50 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
@@ -68,29 +68,6 @@
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.3/Kadaver1023-1005.delta" sparkle:deltaFrom="1005" length="21905050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yNVZkKwmqS4g5d0u2atqQ3Fn0U6M6t+UAuIvSmt/6qkU7bHMOKzy0B8ADgTnIByGLc6PDLXAcI94JtPVFlpkCA=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.3/Kadaver1023-996.delta" sparkle:deltaFrom="996" length="27390274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FuvDmvV0ZNbDh8zQvmTJICX8h+XAXqRUFy73hgh9BgJUbYs33mko4c9QjKbSn7jKRAJkFJ828vYuYbvj/FjNBA=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.3/Kadaver1023-975.delta" sparkle:deltaFrom="975" length="27962590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FilCxn9jiOab4sVruI6BnawEd7AVlJfef5QtPcE5l2Q0Rp7vhNgm9ju536sQpnK+L7f+znIO6xk/+uBMPOVDBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.2</title>
-            <pubDate>Sat, 05 Dec 2026 17:21:44 +0100</pubDate>
-            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>1005</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kadaver 1.0.2 (Beta)</h3>
-<p><strong>Beta-Version: eine Vorabversion zum Testen. Sie wird nur angeboten, wenn in den Einstellungen der Updatekanal Beta gewählt ist.</strong></p>
-<ul>
-<li>Vollständiges 3D-Mikromodell der Hautschichten (Felderhaut) vom Stratum corneum bis zur Tela subcutanea mit 16 Lernzielen</li>
-<li>Eigenständige 3D-Detailstufen ohne 2D-Illustration: direkter Start in 3D über Modell → Detailstufe → Hautschichten</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.2/Kadaver-1.0.2.zip" length="400577711" type="application/octet-stream" sparkle:edSignature="1ccpVUxLihb6j+2Mmeenujyl/ypLJQOpKCYMHxHKLPT9Cx9MKGjHhEY3XvTlDQLbwfxwCpOAw2zVdOHen3gzBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.2/Kadaver1005-996.delta" sparkle:deltaFrom="996" length="6034522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y1yp0fFeVz9ZgZsqa2v1gjMO8q36VFUcxe5hgVhDyPqoA84IR4fOWclZ8jPHIJF6uU3g8jFuz5uw1csDCYqZCQ=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.2/Kadaver1005-975.delta" sparkle:deltaFrom="975" length="6820002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="na6szLRjo6rliNmMwLbL1l/aJj5VBqrT9uksWw6mKxS6Jn8rDlX3PaZniC0XoMJtkwQmIhtugXquuOwP7KFkCw=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.0.2/Kadaver1005-962.delta" sparkle:deltaFrom="962" length="6890794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="z7DT38k5bLcoYpHU7Sn74/gaQy7L7WiZ2GFrclgsCl/2zq6+rD/sTCJvk2rI8EDPobVBhoANGlcaQlGDqYvCCw=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -159,26 +136,6 @@
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.8/Kadaver962-955.delta" sparkle:deltaFrom="955" length="1377534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oVm2A9OB2EiRwjvUXLOCExQWcRIFDJQ947IupgZhLO/C378+d3uDaONY8d73dzsyZBfuan0L8TzurkyMX0czDA=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.8/Kadaver962-930.delta" sparkle:deltaFrom="930" length="1749354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dBf1Ond1gnB3sJ8Yok2L1w895XCBTl9UjJC2MgXzh00YcCYh/GvtYVK5qmidDredh7foKmqlABPt7sF1/lz7DQ=="/>
                 <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.8/Kadaver962-923.delta" sparkle:deltaFrom="923" length="30905022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lrfqv2YQynvh/z9MxzKLTSQXyS6GF4obFOUiRXwiniiSglnWtCThwfYi3+u5L7qgpK5k0CPETKD1Gfs8m6FgBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.9.7</title>
-            <pubDate>Tue, 01 Dec 2026 18:40:20 +0100</pubDate>
-            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
-            <sparkle:version>955</sparkle:version>
-            <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kadaver 0.9.7</h3>
-<ul>
-<li>Präparieraufgaben im 3D-Modell: N. medianus in der Ellenbeuge, N. ischiadicus in der Regio glutealis, A. femoralis im Trigonum femorale und N. tibialis in der Fossa poplitea, jeweils rechts und links</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver-0.9.7.zip" length="393381685" type="application/octet-stream" sparkle:edSignature="Kp4ONGrLh/SODxkIqtWHp2dsmyT5N3lJ2SNSg4ztI5qbFCVqsDclwGiJvS544c/UxFtKg2RUADnsG/sA84CvBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver955-930.delta" sparkle:deltaFrom="930" length="1281914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FlEuHYugQwqUStVs0bYdJauPtB325IP2ahJi6S29s1t4rwRWPda4UOUR+qhP5ZnP2ILvk9XnQH2KJxqBpP9bAw=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver955-923.delta" sparkle:deltaFrom="923" length="30401622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ePx05SreQ1C5Wwe5bSXrMa6YteJSiSDZ85+95/D1xhVm8DK/JeM+OO3rGteD26dnL5AASvgAKuyHolU2ogiKDg=="/>
-                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v0.9.7/Kadaver955-884.delta" sparkle:deltaFrom="884" length="30724654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="03nDOQvIoYGi7AZjFGtufjAsn+8f7xCinNjonFW2BgUwbyPByuN9MSM/KIBLWTL6MmD+VEBjigLB5pNeL+MeBw=="/>
             </sparkle:deltas>
         </item>
         <title>Kadaver</title>
