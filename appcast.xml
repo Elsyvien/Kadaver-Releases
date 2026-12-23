@@ -2,6 +2,31 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.2.1</title>
+            <pubDate>Wed, 23 Dec 2026 13:58:57 +0100</pubDate>
+            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1091</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kadaver 1.2.1 (Beta)</h3>
+<p><strong>Beta-Version: eine Vorabversion zum Testen. Sie wird nur angeboten, wenn in den Einstellungen der Updatekanal Beta gewählt ist.</strong></p>
+<ul>
+<li>Deutlich schnellerer App-Start und Atlas-Wechsel</li>
+<li>Paralleles, priorisiertes Laden der 3D-Modelle (sichtbare Strukturen zuerst) und schnelleres Öffnen der 3D-Mikromodelle</li>
+<li>Flüssigeres 3D-Picking, Hover-Hinweise und 3D-Beschriftungen durch BVH-Beschleunigung</li>
+<li>Sofortige Suche auch bei Tippfehlern</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.2.1/Kadaver-1.2.1.zip" length="513157866" type="application/octet-stream" sparkle:edSignature="meZ6+57h3a8D8MS5YsD2tNrIzXVhGhEdZkZ5kxzsP7RgRZk8FsHpTi+HDHB7HXvmt3sviNUnyLuzzZWR2c5wBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.2.1/Kadaver1091-1089.delta" sparkle:deltaFrom="1089" length="1016122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2Sj/uohgTXnA7kbtkzIrV0ADMmaBQpRDSomR5OVCHNMNuufXrdkulco+fp/muFHtqQnWPmql/eiHICAeXXM6Dg=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.2.1/Kadaver1091-1047.delta" sparkle:deltaFrom="1047" length="28991886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OFrQ6q2c/Sy3YrUa1dkpUuEDBKjFtw7B+Faem1gsE9x2qaxX76KXKaSDGIwKPJf8GfCkgU7fvnavg8MNak6sAg=="/>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.2.1/Kadaver1091-1045.delta" sparkle:deltaFrom="1045" length="28992654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Nn0mfFWfBepoAydXxhatbjit9V7I1nAA6S778k+1+IBGpbgdtxghzu+kyxG0HlqZ/WI1nPi7qik185Tq7jniCg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.0</title>
             <pubDate>Tue, 22 Dec 2026 22:41:16 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
