@@ -2,6 +2,29 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>1.2.2</title>
+            <pubDate>Sat, 26 Dec 2026 22:20:39 +0100</pubDate>
+            <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1099</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kadaver 1.2.2 (Beta)</h3>
+<p><strong>Beta-Version: eine Vorabversion zum Testen. Sie wird nur angeboten, wenn in den Einstellungen der Updatekanal Beta gewählt ist.</strong></p>
+<ul>
+<li>Herzkammer-Füllungen in Physiologie-Animationen wieder sichtbar (Identitätsquaternion)</li>
+<li>3D-Beschriftungsnummern in Detailstufen folgen jetzt Kamerabewegungen</li>
+<li>Pfeiltasten in Textfeldern, Listen-/Export-Fehlermeldungen, XML-Entitäten und Animations-Stopp korrigiert</li>
+<li>Ausgemustertes lokales Board entfernt und Codebase bereinigt</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.2.2/Kadaver-1.2.2.zip" length="513163753" type="application/octet-stream" sparkle:edSignature="H8GLAnUmmSKWOrMLwjG3NXhUInubB8IAr4bJBobpWI7mnVtrB5bnkOhMVNps98VuJBsiHqWuxCsVBSdRvqBWAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Elsyvien/Kadaver-Releases/releases/download/v1.2.2/Kadaver1099-1091.delta" sparkle:deltaFrom="1091" length="1145562" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="90bV2in+u4uwH9B6MBxr3QAEHY3+Q7eMeG2a6MDiXHtQZcMzT0rLxo3BQnFJIEH0wkff2TI7C8QgJsXkKmcYCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.1</title>
             <pubDate>Wed, 23 Dec 2026 13:58:57 +0100</pubDate>
             <link>https://github.com/Elsyvien/Kadaver-Releases/releases/latest</link>
